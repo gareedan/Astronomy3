@@ -1,0 +1,11 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Astronomy.Pages.AboutPage"
+             Title="О нас">
+
+    <StackLayout Padding="10" Spacing="5" BackgroundColor="BlanchedAlmond">
+        <Label Text="Version 1.0.0" TextColor="Black" FontAttributes="Italic" />
+        <Label Text="Sunrise/Sunset data provided by: https://sunrise-sunset.org/api" TextColor="Black" FontAttributes="Italic" />
+        <Label Text="Icons from Font Awesome" TextColor="Black" FontAttributes="Italic"/>
+    </StackLayout>
+</ContentPage>
